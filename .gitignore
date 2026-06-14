@@ -1,0 +1,16 @@
+.Renviron
+*.pdf
+*.jpeg
+*.jpg
+*.svg
+*.png
+*.xlsx
+*.xls
+*.csv
+*.txt
+*.docx
+*.html
+input/
+output/tabelas/
+output/relatorio/
+output/figuras/
